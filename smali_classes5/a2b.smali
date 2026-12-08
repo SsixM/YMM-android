@@ -1,0 +1,12 @@
+.class public La2b;
+.super Lim8;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lim8;-><init>()V
+
+    return-void
+.end method

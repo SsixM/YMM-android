@@ -1,0 +1,2 @@
+.class public abstract Le47;
+.super Ljava/lang/Object;

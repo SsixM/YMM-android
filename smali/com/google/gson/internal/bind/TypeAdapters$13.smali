@@ -1,0 +1,91 @@
+.class Lcom/google/gson/internal/bind/TypeAdapters$13;
+.super Lcom/google/gson/TypeAdapter;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/google/gson/internal/bind/TypeAdapters;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/TypeAdapter<",
+        "Ljava/lang/Number;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final b(Lcom/google/gson/stream/JsonReader;)Ljava/lang/Object;
+    .locals 1
+
+    invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->a0()Lcom/google/gson/stream/JsonToken;
+
+    move-result-object p0
+
+    sget-object v0, Lcom/google/gson/stream/JsonToken;->i:Lcom/google/gson/stream/JsonToken;
+
+    if-ne p0, v0, :cond_0
+
+    invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->c1()V
+
+    const/high16 p0, 0x82e0000
+
+    ushr-int/lit8 p0, p0, 0x17
+
+    or-int/lit8 p0, p0, 0x31
+
+    const/4 p0, 0x3
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->nextDouble()D
+
+    move-result-wide p0
+
+    invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final c(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V
+    .locals 2
+
+    check-cast p2, Ljava/lang/Number;
+
+    if-nez p2, :cond_0
+
+    invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->M()Lcom/google/gson/stream/JsonWriter;
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p2}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v0
+
+    invoke-virtual {p1, v0, v1}, Lcom/google/gson/stream/JsonWriter;->o0(D)Lcom/google/gson/stream/JsonWriter;
+
+    return-void
+.end method

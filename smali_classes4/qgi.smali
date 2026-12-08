@@ -1,0 +1,72 @@
+.class public final synthetic Lqgi;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function0;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lkotlin/jvm/functions/Function1;
+
+.field public final synthetic c:Lpgi;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lkotlin/jvm/functions/Function1;Lpgi;I)V
+    .locals 0
+
+    iput p3, p0, Lqgi;->a:I
+
+    iput-object p1, p0, Lqgi;->b:Lkotlin/jvm/functions/Function1;
+
+    iput-object p2, p0, Lqgi;->c:Lpgi;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    iget v0, p0, Lqgi;->a:I
+
+    iget-object v1, p0, Lqgi;->c:Lpgi;
+
+    iget-object p0, p0, Lqgi;->b:Lkotlin/jvm/functions/Function1;
+
+    packed-switch v0, :pswitch_data_0
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
+    sget-object p0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p0
+
+    :pswitch_0
+    invoke-interface {p0, v1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    const/16 p0, 0x5d15
+
+    mul-int/lit8 p0, p0, 0x5d
+
+    const/high16 p0, 0x3c240000    # 0.010009766f
+
+    sget-object p0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

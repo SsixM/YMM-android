@@ -1,0 +1,111 @@
+.class public final Lssb;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ledz;
+.implements Lf430;
+
+
+# direct methods
+.method public static c(Lblq;Lusb;Lorg/json/JSONObject;)Lusb;
+    .locals 8
+
+    invoke-interface {p0}, Lblq;->d()Z
+
+    move-result v4
+
+    invoke-static {p0}, Lid9;->O(Lblq;)Lgaq;
+
+    move-result-object v0
+
+    new-instance p0, Lusb;
+
+    sget-object v3, Lsq40;->b:Ljrb;
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p1, Lusb;->a:Ldlf;
+
+    :goto_0
+    move-object v5, p1
+
+    goto :goto_1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    goto :goto_0
+
+    :goto_1
+    sget-object v6, Ltcg;->G:Ltcg;
+
+    sget-object v7, Lpz4;->o:Ldpb;
+
+    const/4 v2, 0x1
+
+    const-string v2, "value"
+
+    move-object v1, p2
+
+    invoke-static/range {v0 .. v7}, Lpb8;->O(Lgaq;Lorg/json/JSONObject;Ljava/lang/String;Lrq40;ZLdlf;Lkotlin/jvm/functions/Function1;Lbk50;)Ldlf;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Lusb;-><init>(Ldlf;)V
+
+    return-object p0
+.end method
+
+.method public static d(Lblq;Lusb;)Lorg/json/JSONObject;
+    .locals 2
+
+    const-string v0, "type"
+
+    const/high16 v1, 0x33370000
+
+    xor-int/lit8 v1, v1, 0x32
+
+    const-string v1, "fixed"
+
+    invoke-static {p0, v0, v1}, Lmzp;->u(Lblq;Ljava/lang/String;Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v0
+
+    const-string v1, "value"
+
+    iget-object p1, p1, Lusb;->a:Ldlf;
+
+    invoke-static {p0, v0, v1, p1}, Lpb8;->e0(Lblq;Lorg/json/JSONObject;Ljava/lang/String;Ldlf;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic a(Lblq;Lorg/json/JSONObject;)Lzhj;
+    .locals 0
+
+    const p0, 0x5476ecaf
+
+    xor-int/lit8 p0, p0, 0x3d
+
+    const/4 p0, 0x0
+
+    invoke-static {p1, p0, p2}, Lssb;->c(Lblq;Lusb;Lorg/json/JSONObject;)Lusb;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final bridge synthetic b(Lblq;Ljava/lang/Object;)Lorg/json/JSONObject;
+    .locals 0
+
+    check-cast p2, Lusb;
+
+    invoke-static {p1, p2}, Lssb;->d(Lblq;Lusb;)Lorg/json/JSONObject;
+
+    move-result-object p0
+
+    return-object p0
+.end method

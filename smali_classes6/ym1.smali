@@ -1,0 +1,34 @@
+.class public final Lym1;
+.super Ljava/lang/Object;
+
+
+# instance fields
+.field public final a:Lvp00;
+
+
+# direct methods
+.method public constructor <init>(Lvp00;I)V
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    packed-switch p2, :pswitch_data_0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lym1;->a:Lvp00;
+
+    return-void
+
+    :pswitch_0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lym1;->a:Lvp00;
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method

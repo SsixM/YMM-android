@@ -1,0 +1,13 @@
+.class public final Lru/kinopoisk/sdk/easylogin/internal/C0$b;
+.super Lru/kinopoisk/sdk/easylogin/internal/C0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lru/kinopoisk/sdk/easylogin/internal/C0;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation

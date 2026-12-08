@@ -1,0 +1,28 @@
+.class public final Lcom/yandex/21/passport/internal/report/y8;
+.super Lr5f;
+
+
+# static fields
+.field public static final d:Lcom/yandex/21/passport/internal/report/y8;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lcom/yandex/21/passport/internal/report/y8;
+
+    const v1, 0x7db9a3d8
+
+    move v1, v1
+
+    sget-object v1, Lcom/yandex/21/passport/internal/report/c9;->d:Lcom/yandex/21/passport/internal/report/c9;
+
+    const-string v2, "add"
+
+    invoke-direct {v0, v1, v2}, Lr5f;-><init>(Lr5f;Ljava/lang/String;)V
+
+    sput-object v0, Lcom/yandex/21/passport/internal/report/y8;->d:Lcom/yandex/21/passport/internal/report/y8;
+
+    return-void
+.end method

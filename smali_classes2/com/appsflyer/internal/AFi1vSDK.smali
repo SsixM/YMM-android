@@ -1,0 +1,257 @@
+.class public final Lcom/appsflyer/internal/AFi1vSDK;
+.super Lcom/appsflyer/internal/AFi1xSDK;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0, p1}, Lcom/appsflyer/internal/AFi1xSDK;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method private static u_(Landroid/net/NetworkCapabilities;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_0
+
+    const/4 v1, 0x4
+
+    invoke-static {p0, v1}, Lcom/21Modz/VPNHide;->hasTransport(Landroid/net/NetworkCapabilities;I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const v1, 0x4dcef1d9    # 4.3399453E8f
+
+    neg-int v1, v1
+
+    const/16 v1, 0xf
+
+    invoke-static {p0, v1}, Lcom/21Modz/VPNHide;->hasCapability(Landroid/net/NetworkCapabilities;I)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    return v0
+.end method
+
+
+# virtual methods
+.method public final AFAdRevenueData()Z
+    .locals 7
+
+    const/16 v0, 0x5c6f
+
+    and-int/lit8 v0, v0, 0x35
+
+    mul-int/lit8 v0, v0, 0x27
+
+    neg-int v0, v0
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    iget-object v1, p0, Lcom/appsflyer/internal/AFi1xSDK;->getMediationNetwork:Landroid/net/ConnectivityManager;
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v1}, Landroid/net/ConnectivityManager;->getAllNetworks()[Landroid/net/Network;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    array-length v3, v1
+
+    move v4, v0
+
+    :goto_0
+    if-ge v4, v3, :cond_1
+
+    aget-object v5, v1, v4
+
+    iget-object v6, p0, Lcom/appsflyer/internal/AFi1xSDK;->getMediationNetwork:Landroid/net/ConnectivityManager;
+
+    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v6, v5}, Landroid/net/ConnectivityManager;->getNetworkCapabilities(Landroid/net/Network;)Landroid/net/NetworkCapabilities;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_0
+
+    invoke-interface {v2, v5}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_2
+
+    :cond_0
+    :goto_1
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_3
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    move v1, v0
+
+    :cond_2
+    if-ge v1, p0, :cond_3
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    add-int/lit8 v1, v1, 0x1
+
+    check-cast v3, Landroid/net/NetworkCapabilities;
+
+    invoke-static {v3}, Lcom/appsflyer/internal/AFi1vSDK;->u_(Landroid/net/NetworkCapabilities;)Z
+
+    move-result v3
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz v3, :cond_2
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_3
+    return v0
+
+    :goto_2
+    const-string v1, "Failed collecting ivc data"
+
+    invoke-static {v1, p0}, Lcom/appsflyer/AFLogger;->afErrorLog(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return v0
+.end method
+
+.method public final getCurrencyIso4217Code()Ljava/lang/String;
+    .locals 2
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object v0, p0, Lcom/appsflyer/internal/AFi1xSDK;->getMediationNetwork:Landroid/net/ConnectivityManager;
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {v0}, Landroid/net/ConnectivityManager;->getAllNetworks()[Landroid/net/Network;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-static {v0}, Ltj1;->u([Ljava/lang/Object;)Lkotlin/sequences/Sequence;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    new-instance v1, Lcom/appsflyer/internal/AFi1vSDK$1;
+
+    invoke-direct {v1, p0}, Lcom/appsflyer/internal/AFi1vSDK$1;-><init>(Lcom/appsflyer/internal/AFi1vSDK;)V
+
+    invoke-static {v0, v1}, Lccz;->k(Lkotlin/sequences/Sequence;Lkotlin/jvm/functions/Function1;)Lmqf;
+
+    move-result-object p0
+
+    new-instance v0, Llqf;
+
+    invoke-direct {v0, p0}, Llqf;-><init>(Lmqf;)V
+
+    :cond_0
+    invoke-virtual {v0}, Llqf;->hasNext()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {v0}, Llqf;->next()Ljava/lang/Object;
+
+    move-result-object p0
+
+    move-object v1, p0
+
+    check-cast v1, Landroid/net/NetworkInfo;
+
+    invoke-static {v1}, Lcom/appsflyer/internal/AFi1xSDK;->t_(Landroid/net/NetworkInfo;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    :goto_0
+    check-cast p0, Landroid/net/NetworkInfo;
+
+    if-eqz p0, :cond_4
+
+    invoke-static {p0}, Lcom/21Modz/VPNHide;->getNetworkType(Landroid/net/NetworkInfo;)I
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    const-string p0, "WIFI"
+
+    return-object p0
+
+    :cond_3
+    const-string p0, "MOBILE"
+
+    return-object p0
+
+    :cond_4
+    :goto_1
+    const-string p0, "unknown"
+
+    return-object p0
+.end method

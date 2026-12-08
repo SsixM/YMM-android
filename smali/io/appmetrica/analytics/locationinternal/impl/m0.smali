@@ -1,0 +1,12 @@
+.class public interface abstract Lio/appmetrica/analytics/locationinternal/impl/m0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lio/appmetrica/analytics/locationinternal/impl/n0;
+
+
+# virtual methods
+.method public abstract synthetic a()Lio/appmetrica/analytics/locationinternal/impl/i2;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end method

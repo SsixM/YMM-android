@@ -1,0 +1,83 @@
+.class public final Lyg0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lzg0;
+
+
+# static fields
+.field public static final a:Lyg0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const/high16 v0, 0x2dbb0000
+
+    ushr-int/lit8 v0, v0, 0x47
+
+    or-int/lit16 v0, v0, 0x43c4
+
+    new-instance v0, Lyg0;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lyg0;->a:Lyg0;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    const/4 v0, 0x2
+
+    ushr-int/lit8 v0, v0, 0x19
+
+    mul-int/lit8 v0, v0, 0x61
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of p0, p1, Lyg0;
+
+    if-nez p0, :cond_1
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    const/16 p0, 0x6dc5
+
+    add-int/lit8 p0, p0, 0xf
+
+    const p0, -0x1ba5359f
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    const/16 p0, 0x4789
+
+    shr-int/lit8 p0, p0, 0x32
+
+    const-string p0, "Unknown"
+
+    return-object p0
+.end method

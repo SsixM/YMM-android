@@ -1,0 +1,90 @@
+.class Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection$1;
+.super Lfm70;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;->connectPointer(Ljava/net/URI;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;
+
+
+# direct methods
+.method public constructor <init>(Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;Ljava/net/URI;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection$1;->this$0:Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;
+
+    invoke-direct {p0, p2}, Lfm70;-><init>(Ljava/net/URI;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onClose(ILjava/lang/String;Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Exception;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onMessage(Ljava/lang/String;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public onOpen(Lbez;)V
+    .locals 1
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "connected to "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lfm70;->uri:Ljava/net/URI;
+
+    invoke-virtual {v0}, Ljava/net/URI;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/16 v0, 0x279a
+
+    shl-int/lit8 v0, v0, 0x3a
+
+    const-string v0, "PtrAndKeyboardFragment"
+
+    invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    iget-object p0, p0, Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection$1;->this$0:Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;
+
+    iget-object p0, p0, Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection;->listener:Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection$WebOSTVMouseSocketListener;
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, Lcom/connectsdk/service/webos/WebOSTVMouseSocketConnection$WebOSTVMouseSocketListener;->onConnected()V
+
+    :cond_0
+    return-void
+.end method

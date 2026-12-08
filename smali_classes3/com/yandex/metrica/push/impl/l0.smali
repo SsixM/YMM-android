@@ -1,0 +1,99 @@
+.class Lcom/yandex/metrica/push/impl/l0;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lcom/yandex/metrica/push/PushFilter;
+
+
+# instance fields
+.field private final a:Lcom/yandex/metrica/push/impl/q;
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/metrica/push/impl/q;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/yandex/metrica/push/impl/l0;->a:Lcom/yandex/metrica/push/impl/q;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public filter(Lcom/yandex/metrica/push/core/model/PushMessage;)Lcom/yandex/metrica/push/PushFilter$FilterResult;
+    .locals 1
+
+    invoke-virtual {p1}, Lcom/yandex/metrica/push/core/model/PushMessage;->getNotificationId()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string p0, "PushId is empty"
+
+    const/4 p1, 0x0
+
+    invoke-static {p0, p1}, Lcom/yandex/metrica/push/PushFilter$FilterResult;->silence(Ljava/lang/String;Ljava/lang/String;)Lcom/yandex/metrica/push/PushFilter$FilterResult;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    iget-object p0, p0, Lcom/yandex/metrica/push/impl/l0;->a:Lcom/yandex/metrica/push/impl/q;
+
+    invoke-virtual {p0}, Lcom/yandex/metrica/push/impl/q;->b()Ljava/util/List;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/LinkedList;
+
+    invoke-virtual {p0, p1}, Ljava/util/LinkedList;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "Push with the same push id ["
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 p1, 0x1c98
+
+    xor-int/lit8 p1, p1, 0x29
+
+    rsub-int/lit8 p1, p1, 0x4a
+
+    const-string p1, "] has already been received"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "Duplicate pushId"
+
+    invoke-static {p1, p0}, Lcom/yandex/metrica/push/PushFilter$FilterResult;->silence(Ljava/lang/String;Ljava/lang/String;)Lcom/yandex/metrica/push/PushFilter$FilterResult;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    invoke-static {}, Lcom/yandex/metrica/push/PushFilter$FilterResult;->show()Lcom/yandex/metrica/push/PushFilter$FilterResult;
+
+    move-result-object p0
+
+    return-object p0
+.end method

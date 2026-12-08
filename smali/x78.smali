@@ -1,0 +1,2 @@
+.class public interface abstract Lx78;
+.super Ljava/lang/Object;

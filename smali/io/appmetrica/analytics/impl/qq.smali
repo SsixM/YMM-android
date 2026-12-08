@@ -1,0 +1,2 @@
+.class public interface abstract Lio/appmetrica/analytics/impl/qq;
+.super Ljava/lang/Object;

@@ -1,0 +1,11 @@
+.class public abstract Lcom/google/gson/internal/JsonReaderInternalAccess;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static volatile a:Lcom/google/gson/internal/JsonReaderInternalAccess;
+
+
+# virtual methods
+.method public abstract a(Lcom/google/gson/stream/JsonReader;)V
+.end method

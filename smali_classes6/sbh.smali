@@ -1,0 +1,58 @@
+.class public final Lsbh;
+.super Lbn8;
+
+
+# instance fields
+.field public j:Ljbh;
+
+.field public synthetic k:Ljava/lang/Object;
+
+.field public final synthetic l:Lv79;
+
+.field public m:I
+
+
+# direct methods
+.method public constructor <init>(Lv79;Lbn8;)V
+    .locals 0
+
+    iput-object p1, p0, Lsbh;->l:Lv79;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Lsbh;->k:Ljava/lang/Object;
+
+    iget p1, p0, Lsbh;->m:I
+
+    const/high16 v0, 0x1ad90000
+
+    neg-int v0, v0
+
+    not-int v0, v0
+
+    const/16 v0, 0x16a3
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lsbh;->m:I
+
+    iget-object p1, p0, Lsbh;->l:Lv79;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0, v0, p0}, Lv79;->g(Lkbh;Ljbh;Lbn8;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

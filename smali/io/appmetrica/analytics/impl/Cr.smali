@@ -1,0 +1,7 @@
+.class public interface abstract Lio/appmetrica/analytics/impl/Cr;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Object;)Lio/appmetrica/analytics/impl/Ar;
+.end method

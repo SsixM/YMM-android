@@ -1,0 +1,84 @@
+.class public abstract Lukp;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lhp;
+
+
+# static fields
+.field public static final a:Ljava/util/List;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const v0, 0x46338f6
+
+    nop
+
+    and-int/lit8 v0, v0, 0x6e
+
+    const-string v0, "until"
+
+    invoke-static {v0}, Lkotlin/collections/a;->c(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Lukp;->a:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public static c(Lwhj;Ldb9;)Ltkp;
+    .locals 3
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v0, 0x0
+
+    move-object v1, v0
+
+    :goto_0
+    sget-object v2, Lukp;->a:Ljava/util/List;
+
+    invoke-interface {p0, v2}, Lwhj;->l1(Ljava/util/List;)I
+
+    move-result v2
+
+    if-nez v2, :cond_0
+
+    const/16 v1, 0x24a7
+
+    shl-int/lit8 v1, v1, 0x66
+
+    rsub-int/lit8 v1, v1, 0x1f
+
+    xor-int/lit16 v1, v1, 0x5f7c
+
+    sget-object v1, Lpp;->g:Lop;
+
+    invoke-virtual {v1, p0, p1}, Lop;->a(Lwhj;Ldb9;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ltkp;
+
+    if-eqz v1, :cond_1
+
+    invoke-direct {p1, v1}, Ltkp;-><init>(Ljava/lang/Object;)V
+
+    return-object p1
+
+    :cond_1
+    const-string p1, "until"
+
+    invoke-static {p0, p1}, Lb50;->N(Lwhj;Ljava/lang/String;)V
+
+    throw v0
+.end method

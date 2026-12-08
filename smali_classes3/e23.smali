@@ -1,0 +1,56 @@
+.class public final Le23;
+.super Lbn8;
+
+
+# instance fields
+.field public j:Lt3k;
+
+.field public synthetic k:Ljava/lang/Object;
+
+.field public final synthetic l:Li23;
+
+.field public m:I
+
+
+# direct methods
+.method public constructor <init>(Li23;Lbn8;)V
+    .locals 0
+
+    iput-object p1, p0, Le23;->l:Li23;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Le23;->k:Ljava/lang/Object;
+
+    iget p1, p0, Le23;->m:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Le23;->m:I
+
+    iget-object p1, p0, Le23;->l:Li23;
+
+    const v0, 0x14c610f9    # 1.9999585E-26f
+
+    ushr-int/lit8 v0, v0, 0x66
+
+    mul-int/lit16 v0, v0, 0xee2
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p0}, Li23;->b(Li23;Lt3k;Lbn8;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

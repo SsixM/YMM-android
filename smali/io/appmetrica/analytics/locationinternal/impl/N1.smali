@@ -1,0 +1,13 @@
+.class public interface abstract Lio/appmetrica/analytics/locationinternal/impl/N1;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract a(Ljava/lang/Object;)Ljava/lang/Integer;
+.end method
+
+.method public abstract b(Ljava/lang/Object;)Ljava/lang/String;
+.end method
+
+.method public abstract c(Ljava/lang/Object;)Ljava/lang/Integer;
+.end method

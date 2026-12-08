@@ -1,0 +1,90 @@
+.class Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogramBuilder;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lio/opentelemetry/api/metrics/LongHistogramBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lio/opentelemetry/api/metrics/DefaultMeter;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "NoopLongHistogramBuilder"
+.end annotation
+
+
+# static fields
+.field private static final NOOP:Lio/opentelemetry/api/metrics/LongHistogram;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogram;
+
+    const v1, 0x4b6a0d02    # 1.5338754E7f
+
+    const/16 v1, 0x5953
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogram;-><init>(Lio/opentelemetry/api/metrics/DefaultMeter$1;)V
+
+    sput-object v0, Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogramBuilder;->NOOP:Lio/opentelemetry/api/metrics/LongHistogram;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lio/opentelemetry/api/metrics/DefaultMeter$1;)V
+    .locals 0
+
+    invoke-direct {p0}, Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogramBuilder;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public build()Lio/opentelemetry/api/metrics/LongHistogram;
+    .locals 0
+
+    const p0, 0x36b31149
+
+    sget-object p0, Lio/opentelemetry/api/metrics/DefaultMeter$NoopLongHistogramBuilder;->NOOP:Lio/opentelemetry/api/metrics/LongHistogram;
+
+    return-object p0
+.end method
+
+.method public setDescription(Ljava/lang/String;)Lio/opentelemetry/api/metrics/LongHistogramBuilder;
+    .locals 0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic setExplicitBucketBoundariesAdvice(Ljava/util/List;)Lio/opentelemetry/api/metrics/LongHistogramBuilder;
+    .locals 0
+
+    invoke-super {p0, p1}, Lio/opentelemetry/api/metrics/LongHistogramBuilder;->setExplicitBucketBoundariesAdvice(Ljava/util/List;)Lio/opentelemetry/api/metrics/LongHistogramBuilder;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public setUnit(Ljava/lang/String;)Lio/opentelemetry/api/metrics/LongHistogramBuilder;
+    .locals 0
+
+    return-object p0
+.end method

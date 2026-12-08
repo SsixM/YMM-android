@@ -1,0 +1,2 @@
+.class public interface abstract Lv83;
+.super Ljava/lang/Object;

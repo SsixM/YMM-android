@@ -1,0 +1,62 @@
+.class public final Lqwc;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ld9j;
+.implements Lzhj;
+
+
+# instance fields
+.field public final a:Ldlf;
+
+.field public final b:Ldlf;
+
+.field public final c:Ldlf;
+
+
+# direct methods
+.method public constructor <init>(Ldlf;Ldlf;Ldlf;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lqwc;->a:Ldlf;
+
+    iput-object p2, p0, Lqwc;->b:Ldlf;
+
+    iput-object p3, p0, Lqwc;->c:Ldlf;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final r()Lorg/json/JSONObject;
+    .locals 2
+
+    const v0, 0x32d6255e
+
+    and-int/lit8 v0, v0, 0x6b
+
+    neg-int v0, v0
+
+    shr-int/lit8 v0, v0, 0x6e
+
+    sget-object v0, Lfs4;->b:Llhj;
+
+    iget-object v0, v0, Llhj;->Y9:Lan20;
+
+    invoke-virtual {v0}, Lan20;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lowc;
+
+    sget-object v1, Lfs4;->a:Lal4;
+
+    invoke-virtual {v0, v1, p0}, Lowc;->d(Lblq;Lqwc;)Lorg/json/JSONObject;
+
+    move-result-object p0
+
+    return-object p0
+.end method

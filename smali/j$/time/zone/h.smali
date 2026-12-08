@@ -1,0 +1,95 @@
+.class public final Lj$/time/zone/h;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/security/PrivilegedAction;
+
+
+# instance fields
+.field public final synthetic a:Ljava/util/List;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lj$/time/zone/h;->a:Ljava/util/List;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()Ljava/lang/Object;
+    .locals 4
+
+    const-class v0, Lj$/time/zone/i;
+
+    const-string v1, "java.time.zone.DefaultZoneRulesProvider"
+
+    invoke-static {v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    :try_start_0
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v2
+
+    const/4 v3, 0x1
+
+    invoke-static {v1, v3, v2}, Ljava/lang/Class;->forName(Ljava/lang/String;ZLjava/lang/ClassLoader;)Ljava/lang/Class;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lj$/time/zone/i;
+
+    invoke-static {v0}, Lj$/time/zone/i;->b(Lj$/time/zone/i;)V
+
+    iget-object p0, p0, Lj$/time/zone/h;->a:Ljava/util/List;
+
+    check-cast p0, Ljava/util/ArrayList;
+
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    const/high16 v0, 0x5f240000
+
+    and-int/lit16 v0, v0, 0x6b1c
+
+    new-instance v0, Ljava/lang/Error;
+
+    invoke-direct {v0, p0}, Ljava/lang/Error;-><init>(Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :cond_0
+    new-instance p0, Lj$/time/zone/i;
+
+    invoke-direct {p0}, Lj$/time/zone/i;-><init>()V
+
+    invoke-static {p0}, Lj$/time/zone/i;->b(Lj$/time/zone/i;)V
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

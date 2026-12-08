@@ -1,0 +1,2 @@
+.class public interface abstract Lyxd;
+.super Ljava/lang/Object;

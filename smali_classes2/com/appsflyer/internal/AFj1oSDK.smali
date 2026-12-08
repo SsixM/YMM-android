@@ -1,0 +1,9 @@
+.class public interface abstract Lcom/appsflyer/internal/AFj1oSDK;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract getMonetizationNetwork()Ljava/lang/String;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end method

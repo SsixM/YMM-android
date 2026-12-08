@@ -1,0 +1,87 @@
+.class public final Lb9v;
+.super Lc0i;
+
+
+# virtual methods
+.method public final j1(Lc9v;)V
+    .locals 1
+
+    sget-object v0, Lmv7;->u:Lct10;
+
+    invoke-static {p0, v0}, Lm6y;->g(Lgv7;Landroidx/compose/runtime/f;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ld9v;
+
+    if-eqz p0, :cond_1
+
+    check-cast p0, Lct0;
+
+    if-nez p1, :cond_0
+
+    const/16 p1, 0x1c8a
+
+    add-int/lit8 p1, p1, 0x2c
+
+    sget-object p1, Lc9v;->a:Lsbl;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object p1, Lwt0;->l:Lhx0;
+
+    :cond_0
+    sget-object v0, Lut0;->a:Lut0;
+
+    iget-object p0, p0, Lct0;->b:Lft0;
+
+    invoke-virtual {v0, p0, p1}, Lut0;->a(Landroid/view/View;Lc9v;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final l1(I)Z
+    .locals 0
+
+    const/4 p0, 0x5
+
+    const/4 p0, 0x2
+
+    const/4 p0, 0x3
+
+    if-ne p1, p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x4
+
+    if-ne p1, p0, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final bridge synthetic n()Ljava/lang/Object;
+    .locals 0
+
+    const/high16 p0, 0x4af70000    # 8093696.0f
+
+    or-int/lit8 p0, p0, 0x50
+
+    add-int/lit8 p0, p0, 0x9
+
+    xor-int/lit8 p0, p0, 0x19
+
+    const-string p0, "androidx.compose.ui.input.pointer.PointerHoverIcon"
+
+    return-object p0
+.end method

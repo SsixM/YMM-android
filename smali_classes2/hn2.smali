@@ -1,0 +1,83 @@
+.class public final synthetic Lhn2;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lwf2;
+
+.field public final synthetic c:Lgw9;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lwf2;Lgw9;I)V
+    .locals 0
+
+    iput p3, p0, Lhn2;->a:I
+
+    iput-object p1, p0, Lhn2;->b:Lwf2;
+
+    iput-object p2, p0, Lhn2;->c:Lgw9;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget v0, p0, Lhn2;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object v0, p0, Lhn2;->b:Lwf2;
+
+    iget-object p0, p0, Lhn2;->c:Lgw9;
+
+    monitor-enter p0
+
+    monitor-exit p0
+
+    iget-object v0, v0, Lwf2;->b:Ljava/lang/Object;
+
+    check-cast v0, Lkn2;
+
+    const/high16 v1, 0x228d0000
+
+    mul-int/lit8 v1, v1, 0x77
+
+    sget v1, Lhg50;->a:I
+
+    invoke-interface {v0, p0}, Lkn2;->y(Lgw9;)V
+
+    return-void
+
+    :pswitch_0
+    iget-object v0, p0, Lhn2;->b:Lwf2;
+
+    iget-object p0, p0, Lhn2;->c:Lgw9;
+
+    iget-object v0, v0, Lwf2;->b:Ljava/lang/Object;
+
+    check-cast v0, Lkn2;
+
+    sget v1, Lhg50;->a:I
+
+    invoke-interface {v0, p0}, Lkn2;->H(Lgw9;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

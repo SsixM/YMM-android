@@ -1,0 +1,139 @@
+.class public interface abstract Lpy80;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public A()Ljava/lang/String;
+    .locals 0
+
+    const/16 p0, 0x1424
+
+    shr-int/lit8 p0, p0, 0x39
+
+    neg-int p0, p0
+
+    not-int p0, p0
+
+    const/high16 p0, 0x75640000
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public abstract B(II)V
+.end method
+
+.method public abstract D(Lscs;)V
+.end method
+
+.method public abstract H(Lscs;)V
+.end method
+
+.method public abstract I()Lj040;
+.end method
+
+.method public abstract L(Lru/yandex/video/m3/data/dto/VideoData;Lru/yandex/video/m3/data/PlaybackParameters;)V
+.end method
+
+.method public abstract O()J
+.end method
+
+.method public abstract R()Lj040;
+.end method
+
+.method public abstract S()Ljava/lang/String;
+.end method
+
+.method public abstract U(Lvks;)V
+.end method
+
+.method public abstract V()Lru/yandex/video/m3/data/dto/VideoData;
+.end method
+
+.method public abstract W(Ljava/lang/String;Lru/yandex/video/m3/data/PlaybackParameters;)V
+.end method
+
+.method public abstract X(Lvks;)V
+.end method
+
+.method public abstract Z()Ljava/lang/Object;
+.end method
+
+.method public abstract a()V
+.end method
+
+.method public abstract b()V
+.end method
+
+.method public abstract c()Z
+.end method
+
+.method public abstract d()Z
+.end method
+
+.method public abstract e()V
+.end method
+
+.method public abstract f()Ltnx;
+.end method
+
+.method public abstract g()Z
+.end method
+
+.method public abstract getPosition()J
+.end method
+
+.method public abstract getVolume()F
+.end method
+
+.method public abstract h(Ltnx;)V
+.end method
+
+.method public abstract i(F)V
+.end method
+
+.method public abstract j(F)V
+.end method
+
+.method public abstract k()J
+.end method
+
+.method public abstract l()F
+.end method
+
+.method public abstract m()Lru/yandex/video/m3/data/PlaybackStats;
+.end method
+
+.method public abstract n()I
+.end method
+
+.method public abstract o()Lru/yandex/video/m3/data/StreamType;
+.end method
+
+.method public abstract p()J
+.end method
+
+.method public abstract q()Lru/yandex/video/m3/data/PlaybackViewState;
+.end method
+
+.method public abstract r()J
+.end method
+
+.method public abstract s()Lru/yandex/video/m3/data/VideoType;
+.end method
+
+.method public abstract stop()V
+.end method
+
+.method public abstract t()J
+.end method
+
+.method public abstract v(J)V
+.end method
+
+.method public abstract w()Lj040;
+.end method
+
+.method public abstract z()V
+.end method

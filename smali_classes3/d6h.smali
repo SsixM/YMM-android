@@ -1,0 +1,54 @@
+.class public final Ld6h;
+.super Lbn8;
+
+
+# instance fields
+.field public j:Ljava/lang/Iterable;
+
+.field public k:Ladj;
+
+.field public synthetic l:Ljava/lang/Object;
+
+.field public final synthetic m:Lg6h;
+
+.field public n:I
+
+
+# direct methods
+.method public constructor <init>(Lg6h;Lbn8;)V
+    .locals 0
+
+    iput-object p1, p0, Ld6h;->m:Lg6h;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Ld6h;->l:Ljava/lang/Object;
+
+    iget p1, p0, Ld6h;->n:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Ld6h;->n:I
+
+    iget-object p1, p0, Ld6h;->m:Lg6h;
+
+    const/4 v0, 0x4
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p0}, Lg6h;->a(Lg6h;Ljava/lang/Iterable;Lbn8;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

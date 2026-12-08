@@ -1,0 +1,2 @@
+.class public abstract La49;
+.super Ljava/lang/Object;

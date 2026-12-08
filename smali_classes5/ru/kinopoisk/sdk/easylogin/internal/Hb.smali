@@ -1,0 +1,11 @@
+.class public interface abstract Lru/kinopoisk/sdk/easylogin/internal/Hb;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public abstract a(Lru/kinopoisk/sdk/easylogin/internal/H3;)Z
+    .param p1    # Lru/kinopoisk/sdk/easylogin/internal/H3;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+.end method

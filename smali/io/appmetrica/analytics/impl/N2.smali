@@ -1,0 +1,31 @@
+.class public abstract Lio/appmetrica/analytics/impl/N2;
+.super Ljava/lang/Object;
+
+
+# direct methods
+.method public static final a()Lio/appmetrica/analytics/appsetid/internal/IAppSetIdRetriever;
+    .locals 1
+
+    const/high16 v0, 0x1f600000
+
+    const-string v0, "com.google.android.gms.appset.AppSet"
+
+    invoke-static {v0}, Lio/appmetrica/analytics/coreutils/internal/reflection/ReflectionUtils;->detectClassExists(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Lio/appmetrica/analytics/appsetid/internal/AppSetIdRetriever;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/appsetid/internal/AppSetIdRetriever;-><init>()V
+
+    return-object v0
+
+    :cond_0
+    new-instance v0, Lio/appmetrica/analytics/impl/Z8;
+
+    invoke-direct {v0}, Lio/appmetrica/analytics/impl/Z8;-><init>()V
+
+    return-object v0
+.end method

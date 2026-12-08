@@ -1,0 +1,58 @@
+.class public final Lfj70;
+.super Ljava/lang/Object;
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of p0, p1, Lfj70;
+
+    if-nez p0, :cond_1
+
+    const/4 p0, 0x0
+
+    and-int/lit16 p0, p0, 0x2b33
+
+    const/4 p0, 0x0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    nop
+
+    const p0, 0x7e154aca
+
+    const/4 p0, 0x0
+
+    invoke-static {p0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    const p0, 0x68a7044f
+
+    const-string p0, "ServerPermissionsCapabilityParams(enabled=false)"
+
+    return-object p0
+.end method

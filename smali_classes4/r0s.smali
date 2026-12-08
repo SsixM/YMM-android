@@ -1,0 +1,72 @@
+.class public abstract synthetic Lr0s;
+.super Ljava/lang/Object;
+
+
+# static fields
+.field public static final synthetic a:[I
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 6
+
+    const/high16 v0, 0x46a80000    # 21504.0f
+
+    nop
+
+    or-int/lit16 v0, v0, 0x4896
+
+    const/4 v0, 0x5
+
+    invoke-static {v0}, Lqa10;->G(I)[I
+
+    move-result-object v1
+
+    array-length v1, v1
+
+    new-array v1, v1, [I
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x3
+
+    :try_start_0
+    aput v2, v1, v3
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    const/4 v4, 0x2
+
+    const/4 v5, 0x4
+
+    :try_start_1
+    aput v4, v1, v5
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    :catch_1
+    :try_start_2
+    aput v3, v1, v4
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    :catch_2
+    const/4 v3, 0x0
+
+    :try_start_3
+    aput v5, v1, v3
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    :catch_3
+    :try_start_4
+    aput v0, v1, v2
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    :catch_4
+    sput-object v1, Lr0s;->a:[I
+
+    return-void
+.end method

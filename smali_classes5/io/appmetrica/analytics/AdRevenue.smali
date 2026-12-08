@@ -1,0 +1,171 @@
+.class public Lio/appmetrica/analytics/AdRevenue;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lio/appmetrica/analytics/AdRevenue$Builder;
+    }
+.end annotation
+
+
+# instance fields
+.field public final adNetwork:Ljava/lang/String;
+
+.field public final adPlacementId:Ljava/lang/String;
+
+.field public final adPlacementName:Ljava/lang/String;
+
+.field public final adRevenue:Ljava/math/BigDecimal;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final adType:Lio/appmetrica/analytics/AdType;
+
+.field public final adUnitId:Ljava/lang/String;
+
+.field public final adUnitName:Ljava/lang/String;
+
+.field public final currency:Ljava/util/Currency;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
+
+.field public final payload:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final precision:Ljava/lang/String;
+
+
+# direct methods
+.method private constructor <init>(Ljava/math/BigDecimal;Ljava/util/Currency;Lio/appmetrica/analytics/AdType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lio/appmetrica/analytics/AdRevenue;->adRevenue:Ljava/math/BigDecimal;
+
+    iput-object p2, p0, Lio/appmetrica/analytics/AdRevenue;->currency:Ljava/util/Currency;
+
+    iput-object p3, p0, Lio/appmetrica/analytics/AdRevenue;->adType:Lio/appmetrica/analytics/AdType;
+
+    iput-object p4, p0, Lio/appmetrica/analytics/AdRevenue;->adNetwork:Ljava/lang/String;
+
+    iput-object p5, p0, Lio/appmetrica/analytics/AdRevenue;->adUnitId:Ljava/lang/String;
+
+    iput-object p6, p0, Lio/appmetrica/analytics/AdRevenue;->adUnitName:Ljava/lang/String;
+
+    iput-object p7, p0, Lio/appmetrica/analytics/AdRevenue;->adPlacementId:Ljava/lang/String;
+
+    iput-object p8, p0, Lio/appmetrica/analytics/AdRevenue;->adPlacementName:Ljava/lang/String;
+
+    iput-object p9, p0, Lio/appmetrica/analytics/AdRevenue;->precision:Ljava/lang/String;
+
+    if-nez p10, :cond_0
+
+    const p1, 0x856d52e
+
+    shl-int/lit8 p1, p1, 0x29
+
+    xor-int/lit8 p1, p1, 0x62
+
+    xor-int/lit8 p1, p1, 0x5b
+
+    const p1, 0x49c6499c    # 1624371.5f
+
+    const/4 p1, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {p10}, Lio/appmetrica/analytics/coreutils/internal/collection/CollectionUtils;->unmodifiableMapCopy(Ljava/util/Map;)Ljava/util/Map;
+
+    move-result-object p1
+
+    :goto_0
+    iput-object p1, p0, Lio/appmetrica/analytics/AdRevenue;->payload:Ljava/util/Map;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/math/BigDecimal;Ljava/util/Currency;Lio/appmetrica/analytics/AdType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;I)V
+    .locals 0
+
+    invoke-direct/range {p0 .. p10}, Lio/appmetrica/analytics/AdRevenue;-><init>(Ljava/math/BigDecimal;Ljava/util/Currency;Lio/appmetrica/analytics/AdType;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
+
+    return-void
+.end method
+
+.method public static newBuilder(DLjava/util/Currency;)Lio/appmetrica/analytics/AdRevenue$Builder;
+    .locals 2
+    .param p2    # Ljava/util/Currency;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    new-instance v0, Lio/appmetrica/analytics/AdRevenue$Builder;
+
+    new-instance v1, Ljava/math/BigDecimal;
+
+    invoke-static {p0, p1}, Lio/appmetrica/analytics/impl/vr;->a(D)D
+
+    move-result-wide p0
+
+    invoke-direct {v1, p0, p1}, Ljava/math/BigDecimal;-><init>(D)V
+
+    const/4 p0, 0x0
+
+    invoke-direct {v0, v1, p2, p0}, Lio/appmetrica/analytics/AdRevenue$Builder;-><init>(Ljava/math/BigDecimal;Ljava/util/Currency;I)V
+
+    return-object v0
+.end method
+
+.method public static newBuilder(JLjava/util/Currency;)Lio/appmetrica/analytics/AdRevenue$Builder;
+    .locals 1
+    .param p2    # Ljava/util/Currency;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    new-instance v0, Lio/appmetrica/analytics/AdRevenue$Builder;
+
+    invoke-static {p0, p1}, Lio/appmetrica/analytics/impl/vr;->a(J)Ljava/math/BigDecimal;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    invoke-direct {v0, p0, p2, p1}, Lio/appmetrica/analytics/AdRevenue$Builder;-><init>(Ljava/math/BigDecimal;Ljava/util/Currency;I)V
+
+    return-object v0
+.end method
+
+.method public static newBuilder(Ljava/math/BigDecimal;Ljava/util/Currency;)Lio/appmetrica/analytics/AdRevenue$Builder;
+    .locals 2
+    .param p0    # Ljava/math/BigDecimal;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p1    # Ljava/util/Currency;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    new-instance v0, Lio/appmetrica/analytics/AdRevenue$Builder;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, p1, v1}, Lio/appmetrica/analytics/AdRevenue$Builder;-><init>(Ljava/math/BigDecimal;Ljava/util/Currency;I)V
+
+    return-object v0
+.end method

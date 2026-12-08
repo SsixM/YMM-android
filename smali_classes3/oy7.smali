@@ -1,0 +1,2 @@
+.class public interface abstract Loy7;
+.super Ljava/lang/Object;

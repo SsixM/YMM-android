@@ -1,0 +1,310 @@
+.class public final Losv;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Lfcz;
+
+
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Lgsv;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Lgsv;)V
+    .locals 0
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Losv;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Losv;->b:Lgsv;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    const v0, 0x5bd69e16
+
+    add-int/lit8 v0, v0, 0x6f
+
+    add-int/lit8 v0, v0, 0x5b
+
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Primitive descriptor "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Losv;->a:Ljava/lang/String;
+
+    const-string v2, " does not have elements"
+
+    invoke-static {v1, p0, v2}, Lqa10;->s(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public final b()Z
+    .locals 0
+
+    const/high16 p0, 0x42bd0000    # 94.5f
+
+    shl-int/lit8 p0, p0, 0x69
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final c(Ljava/lang/String;)I
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p0}, Losv;->a()V
+
+    const p0, 0x20cbfa5c
+
+    nop
+
+    ushr-int/lit8 p0, p0, 0x6b
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final d()I
+    .locals 0
+
+    const/16 p0, 0x6e8f
+
+    nop
+
+    or-int/lit8 p0, p0, 0x78
+
+    xor-int/lit16 p0, p0, 0x7dd5
+
+    move p0, p0
+
+    const/16 p0, 0x6c7b
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final e(I)Ljava/lang/String;
+    .locals 0
+
+    invoke-virtual {p0}, Losv;->a()V
+
+    const/high16 p0, 0x4a90000
+
+    rsub-int/lit8 p0, p0, 0x2c
+
+    rsub-int/lit8 p0, p0, 0x36
+
+    const/high16 p0, 0x23c0000
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    instance-of v0, p1, Losv;
+
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    check-cast p1, Losv;
+
+    iget-object v0, p1, Losv;->a:Ljava/lang/String;
+
+    iget-object v1, p0, Losv;->a:Ljava/lang/String;
+
+    invoke-virtual {v1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object p0, p0, Losv;->b:Lgsv;
+
+    iget-object p1, p1, Losv;->b:Lgsv;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->e(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    :goto_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final f(I)Ljava/util/List;
+    .locals 0
+
+    invoke-virtual {p0}, Losv;->a()V
+
+    const/16 p0, 0x47bd
+
+    and-int/lit8 p0, p0, 0x7e
+
+    and-int/lit8 p0, p0, 0x32
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final g(I)Lfcz;
+    .locals 0
+
+    invoke-virtual {p0}, Losv;->a()V
+
+    const p0, 0x5d04631b
+
+    move p0, p0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final getAnnotations()Ljava/util/List;
+    .locals 0
+
+    nop
+
+    const/16 p0, 0x4282
+
+    sget-object p0, Lv6e;->a:Lv6e;
+
+    return-object p0
+.end method
+
+.method public final getKind()Lw9m;
+    .locals 0
+
+    iget-object p0, p0, Losv;->b:Lgsv;
+
+    return-object p0
+.end method
+
+.method public final h()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Losv;->a:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    iget-object v0, p0, Losv;->a:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
+
+    move-result v0
+
+    iget-object p0, p0, Losv;->b:Lgsv;
+
+    invoke-virtual {p0}, Lw9m;->hashCode()I
+
+    move-result p0
+
+    mul-int/lit8 p0, p0, 0x1f
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final i(I)Z
+    .locals 0
+
+    invoke-virtual {p0}, Losv;->a()V
+
+    const/4 p0, 0x6
+
+    add-int/lit16 p0, p0, 0x6709
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final isInline()Z
+    .locals 0
+
+    const/4 p0, 0x5
+
+    or-int/lit16 p0, p0, 0xfb9
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    nop
+
+    const/16 v0, 0xfc
+
+    add-int/lit8 v0, v0, 0xd
+
+    const/4 v0, 0x1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "PrimitiveDescriptor("
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Losv;->a:Ljava/lang/String;
+
+    const/16 v1, 0x29
+
+    invoke-static {v0, p0, v1}, Lzll;->r(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

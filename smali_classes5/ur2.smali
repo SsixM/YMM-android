@@ -1,0 +1,2 @@
+.class public interface abstract Lur2;
+.super Ljava/lang/Object;

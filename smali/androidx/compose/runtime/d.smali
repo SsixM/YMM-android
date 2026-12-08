@@ -1,0 +1,116 @@
+.class public final Landroidx/compose/runtime/d;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Landroid/os/Parcelable$ClassLoaderCreator;
+
+
+# direct methods
+.method public static a(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+    .locals 2
+
+    if-nez p1, :cond_0
+
+    const-class p1, Landroidx/compose/runtime/d;
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object p1
+
+    :cond_0
+    invoke-virtual {p0, p1}, Landroid/os/Parcel;->readValue(Ljava/lang/ClassLoader;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
+
+    new-instance v0, Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+
+    if-eqz p0, :cond_3
+
+    const/4 v1, 0x1
+
+    if-eq p0, v1, :cond_2
+
+    const/4 v1, 0x2
+
+    if-ne p0, v1, :cond_1
+
+    sget-object p0, Lex80;->d:Lex80;
+
+    goto :goto_0
+
+    :cond_1
+    const-string p1, "Unsupported MutableState policy "
+
+    const v0, 0x88e4bd9
+
+    nop
+
+    or-int/lit8 v0, v0, 0x48
+
+    mul-int/lit16 v0, v0, 0x59bb
+
+    const-string v0, " was restored"
+
+    invoke-static {p0, p1, v0}, Lzll;->e(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lc;->r(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_2
+    sget-object p0, Lnp1;->f:Lnp1;
+
+    goto :goto_0
+
+    :cond_3
+    sget-object p0, Lnp1;->e:Lnp1;
+
+    :goto_0
+    invoke-direct {v0, p1, p0}, Ls810;-><init>(Ljava/lang/Object;Lt810;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    .locals 0
+
+    const/4 p0, 0x3
+
+    const/4 p0, 0x4
+
+    const/4 p0, 0x0
+
+    invoke-static {p1, p0}, Landroidx/compose/runtime/d;->a(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final bridge synthetic createFromParcel(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p1, p2}, Landroidx/compose/runtime/d;->a(Landroid/os/Parcel;Ljava/lang/ClassLoader;)Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final newArray(I)[Ljava/lang/Object;
+    .locals 0
+
+    new-array p0, p1, [Landroidx/compose/runtime/ParcelableSnapshotMutableState;
+
+    return-object p0
+.end method

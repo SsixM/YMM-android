@@ -1,0 +1,56 @@
+.class public final Ldi20;
+.super Lbn8;
+
+
+# instance fields
+.field public j:Lbi20;
+
+.field public synthetic k:Ljava/lang/Object;
+
+.field public final synthetic l:Lms;
+
+.field public m:I
+
+
+# direct methods
+.method public constructor <init>(Lms;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+
+    iput-object p1, p0, Ldi20;->l:Lms;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Ldi20;->k:Ljava/lang/Object;
+
+    iget p1, p0, Ldi20;->m:I
+
+    const/4 v0, 0x1
+
+    not-int v0, v0
+
+    and-int/lit8 v0, v0, 0x4e
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Ldi20;->m:I
+
+    iget-object p1, p0, Ldi20;->l:Lms;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0, p0}, Lms;->b(Lkotlin/Pair;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

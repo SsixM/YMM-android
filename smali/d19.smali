@@ -1,0 +1,2 @@
+.class public abstract Ld19;
+.super Ljava/lang/Object;

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="24.0dp" android:width="24.0dp" android:viewportWidth="24.0" android:viewportHeight="24.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M12,0L12,0A12,12 0,0 1,24 12L24,12A12,12 0,0 1,12 24L12,24A12,12 0,0 1,0 12L0,12A12,12 0,0 1,12 0z" />
+        <path android:fillColor="@drawable/$ic_android_plus_active__0" android:pathData="m14.429,0.2459c-0.7844,-0.1612 -1.5967,-0.2459 -2.4287,-0.2459 -6.6274,0 -12,5.3726 -12,12 0,6.6274 5.3726,12 12,12 6.6274,0 12,-5.3726 12,-12 0,-0.2106 -0.0054,-0.42 -0.0161,-0.6279h-8.6996l-1.6877,8.0202h-3.1968l1.6876,-8.0202h-7.5349l0.6354,-3.0246h7.536l1.7048,-8.1016z" />
+        <path android:fillColor="@drawable/$ic_android_plus_active__1" android:pathData="m23.434,8.3475h-7.5133l1.4863,-7.0632c2.8474,1.4396 5.0432,3.9808 6.027,7.0632z" />
+        <path android:fillColor="#ffffffff" android:pathData="M12,12m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+        <group>
+            <clip-path android:pathData="M0,0h24v24h-24z" />
+            <path android:fillColor="@drawable/$ic_android_plus_active__2" android:pathData="m12.96,19.2 l2.34,-7.2h8.7c0,3.1826 -1.2643,6.2348 -3.5147,8.4853 -2.2504,2.2504 -5.3027,3.5147 -8.4853,3.5147s-6.2349,-1.2643 -8.4853,-3.5147c-2.2504,-2.2505 -3.5147,-5.3027 -3.5147,-8.4853s1.2643,-6.2348 3.5147,-8.4853c2.2504,-2.2504 5.3027,-3.5147 8.4853,-3.5147 1.2591,-0 2.5103,0.1977 3.708,0.586l-2.734,8.414h-7.986l-0.976,3h7.988l-2.34,7.2h3.3zM16.274,9 L18.564,1.956c2.5043,1.6363 4.308,4.1481 5.058,7.044h-7.348z" android:fillType="evenOdd" />
+        </group>
+    </group>
+</vector>

@@ -1,0 +1,2 @@
+.class public interface abstract Ljuf;
+.super Ljava/lang/Object;

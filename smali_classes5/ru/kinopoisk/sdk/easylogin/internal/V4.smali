@@ -1,0 +1,86 @@
+.class public final Lru/kinopoisk/sdk/easylogin/internal/V4;
+.super Ljtj;
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljtj;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Lak7;",
+        "Ljava/lang/Integer;",
+        "Lkotlin/Unit;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lru/kinopoisk/sdk/easylogin/internal/H3;
+
+.field public final synthetic b:Lfp40;
+
+.field public final synthetic c:Lyqn;
+
+.field public final synthetic d:I
+
+
+# direct methods
+.method public constructor <init>(Lru/kinopoisk/sdk/easylogin/internal/H3;Lfp40;Lyqn;I)V
+    .locals 0
+
+    iput-object p1, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->a:Lru/kinopoisk/sdk/easylogin/internal/H3;
+
+    iput-object p2, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->b:Lfp40;
+
+    iput-object p3, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->c:Lyqn;
+
+    iput p4, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->d:I
+
+    const p1, 0x640b7c7f
+
+    move p1, p1
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1}, Ljtj;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    check-cast p1, Lak7;
+
+    check-cast p2, Ljava/lang/Number;
+
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
+    iget-object p2, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->a:Lru/kinopoisk/sdk/easylogin/internal/H3;
+
+    iget-object v0, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->b:Lfp40;
+
+    iget-object v1, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->c:Lyqn;
+
+    iget p0, p0, Lru/kinopoisk/sdk/easylogin/internal/V4;->d:I
+
+    or-int/lit8 p0, p0, 0x1
+
+    invoke-static {p0}, Lf6s;->W(I)I
+
+    move-result p0
+
+    invoke-static {p2, v0, v1, p1, p0}, Lru/kinopoisk/sdk/easylogin/internal/W4;->a(Lru/kinopoisk/sdk/easylogin/internal/H3;Lfp40;Lyqn;Lak7;I)V
+
+    const/16 p0, 0x5ba5
+
+    sget-object p0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p0
+.end method

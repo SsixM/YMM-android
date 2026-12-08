@@ -1,0 +1,52 @@
+.class public final Ldo6;
+.super Lbn8;
+
+
+# instance fields
+.field public synthetic j:Ljava/lang/Object;
+
+.field public final synthetic k:Lhp6;
+
+.field public l:I
+
+
+# direct methods
+.method public constructor <init>(Lhp6;Lbn8;)V
+    .locals 0
+
+    iput-object p1, p0, Ldo6;->k:Lhp6;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Ldo6;->j:Ljava/lang/Object;
+
+    iget p1, p0, Ldo6;->l:I
+
+    const v0, 0x8aced36
+
+    mul-int/lit16 v0, v0, 0x3cc6
+
+    const v0, 0x4c45a2e2    # 5.180916E7f
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Ldo6;->l:I
+
+    iget-object p1, p0, Ldo6;->k:Lhp6;
+
+    invoke-virtual {p1, p0}, Lhp6;->q(Lbn8;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,34 @@
+.class public final Lo6t;
+.super Lv6t;
+
+
+# instance fields
+.field public final f:Lcs5;
+
+
+# direct methods
+.method public constructor <init>(Lru/yandex/music/data/domainitem/PlaylistDomainItem;Ljt10;Lqce;Ljava/util/ArrayList;Lcs5;Lv6e;)V
+    .locals 6
+
+    invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p6
+
+    invoke-direct/range {v0 .. v5}, Lv6t;-><init>(Lru/yandex/music/data/domainitem/PlaylistDomainItem;Ljt10;Lqce;Ljava/util/List;Ljava/util/List;)V
+
+    iput-object p5, v0, Lo6t;->f:Lcs5;
+
+    return-void
+.end method

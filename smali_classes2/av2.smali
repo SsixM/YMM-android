@@ -1,0 +1,2 @@
+.class public interface abstract Lav2;
+.super Ljava/lang/Object;

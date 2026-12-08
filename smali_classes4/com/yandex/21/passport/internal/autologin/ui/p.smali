@@ -1,0 +1,54 @@
+.class public final Lcom/yandex/21/passport/internal/autologin/ui/p;
+.super Lbn8;
+
+
+# instance fields
+.field public j:Lcom/yandex/21/passport/internal/properties/AutoLoginProperties;
+
+.field public k:Ljava/lang/Object;
+
+.field public synthetic l:Ljava/lang/Object;
+
+.field public final synthetic m:Lcom/yandex/21/passport/internal/autologin/ui/s;
+
+.field public n:I
+
+
+# direct methods
+.method public constructor <init>(Lcom/yandex/21/passport/internal/autologin/ui/s;Lbn8;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/yandex/21/passport/internal/autologin/ui/p;->m:Lcom/yandex/21/passport/internal/autologin/ui/s;
+
+    invoke-direct {p0, p2}, Lbn8;-><init>(Lkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    iput-object p1, p0, Lcom/yandex/21/passport/internal/autologin/ui/p;->l:Ljava/lang/Object;
+
+    iget p1, p0, Lcom/yandex/21/passport/internal/autologin/ui/p;->n:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lcom/yandex/21/passport/internal/autologin/ui/p;->n:I
+
+    iget-object p1, p0, Lcom/yandex/21/passport/internal/autologin/ui/p;->m:Lcom/yandex/21/passport/internal/autologin/ui/s;
+
+    const/16 v0, 0x4f05
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p0}, Lcom/yandex/21/passport/internal/autologin/ui/s;->b(Lcom/yandex/21/passport/internal/autologin/ui/s;Lcom/yandex/21/passport/internal/properties/AutoLoginProperties;Lbn8;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method

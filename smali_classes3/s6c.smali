@@ -1,0 +1,2 @@
+.class public interface abstract Ls6c;
+.super Ljava/lang/Object;

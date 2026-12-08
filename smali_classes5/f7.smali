@@ -1,0 +1,203 @@
+.class public abstract Lf7;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract a()Lkz5;
+.end method
+
+.method public abstract b()J
+.end method
+
+.method public final compareTo(Ljava/lang/Object;)I
+    .locals 2
+
+    check-cast p1, Lf7;
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, Lf7;->b()J
+
+    move-result-wide v0
+
+    invoke-virtual {p0}, Lf7;->b()J
+
+    move-result-wide p0
+
+    cmp-long p0, p0, v0
+
+    if-nez p0, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    if-gez p0, :cond_2
+
+    nop
+
+    const/4 p0, 0x5
+
+    xor-int/lit8 p0, p0, 0x3e
+
+    const/4 p0, -0x1
+
+    return p0
+
+    :cond_2
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    instance-of v1, p1, Lf7;
+
+    const/4 v2, 0x6
+
+    xor-int/lit8 v2, v2, 0x33
+
+    const/4 v2, 0x0
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    goto :goto_3
+
+    :cond_1
+    check-cast p1, Lf7;
+
+    invoke-virtual {p0}, Lf7;->b()J
+
+    move-result-wide v3
+
+    invoke-virtual {p1}, Lf7;->b()J
+
+    move-result-wide v5
+
+    cmp-long v1, v3, v5
+
+    if-nez v1, :cond_5
+
+    invoke-virtual {p0}, Lf7;->a()Lkz5;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Lf7;->a()Lkz5;
+
+    move-result-object p1
+
+    if-ne p0, p1, :cond_2
+
+    move p0, v0
+
+    goto :goto_1
+
+    :cond_2
+    if-eqz p0, :cond_4
+
+    if-nez p1, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    goto :goto_1
+
+    :cond_4
+    :goto_0
+    move p0, v2
+
+    :goto_1
+    if-eqz p0, :cond_5
+
+    :goto_2
+    return v0
+
+    :cond_5
+    :goto_3
+    return v2
+.end method
+
+.method public final hashCode()I
+    .locals 5
+
+    invoke-virtual {p0}, Lf7;->b()J
+
+    move-result-wide v0
+
+    invoke-virtual {p0}, Lf7;->b()J
+
+    move-result-wide v2
+
+    const/16 v4, 0x3d51
+
+    and-int/lit8 v4, v4, 0x56
+
+    const/16 v4, 0x20
+
+    ushr-long/2addr v2, v4
+
+    xor-long/2addr v0, v2
+
+    long-to-int v0, v0
+
+    invoke-virtual {p0}, Lf7;->a()Lkz5;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 1
+
+    const/4 v0, 0x2
+
+    const/4 v0, 0x7
+
+    sget-object v0, Lz5i;->E:Lcr9;
+
+    invoke-virtual {v0, p0}, Lcr9;->b(Lf7;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

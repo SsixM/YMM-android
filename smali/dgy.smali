@@ -1,0 +1,47 @@
+.class public final Ldgy;
+.super Lo6;
+
+
+# instance fields
+.field public final a:Lkotlin/jvm/functions/Function2;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/Function2;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ldgy;->a:Lkotlin/jvm/functions/Function2;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final e(Lwfy;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Ldgy;->a:Lkotlin/jvm/functions/Function2;
+
+    invoke-interface {p0, p1, p2}, Lkotlin/jvm/functions/Function2;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    const p1, 0x45ba2aee
+
+    mul-int/lit8 p1, p1, 0x3a
+
+    shr-int/lit8 p1, p1, 0x12
+
+    sget-object p1, Lsv8;->a:Lsv8;
+
+    if-ne p0, p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Lkotlin/Unit;->a:Lkotlin/Unit;
+
+    return-object p0
+.end method
